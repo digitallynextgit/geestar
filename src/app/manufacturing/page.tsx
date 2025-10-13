@@ -41,13 +41,13 @@ export default function Manufacturing() {
     <div className="min-h-screen bg-white">
       {/* Hero Section */}
       <AnimatedSection animation="fadeInUp">
-        <section className="bg-gradient-to-br from-blue-50 to-indigo-100 h-[100vh] pt-48 rounded-3xl my-2 mx-6">
+        <section className="bg-gradient-to-br from-secondary/10 to-secondary/20 h-[100vh] pt-48 rounded-3xl my-2 mx-6">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="text-center">
               <h1 className="text-4xl md:text-6xl font-semibold mb-6">
-                Our <span className="text-red-600">Manufacturing</span> Infrastructure
+                Our <span className="text-primary">Manufacturing</span> Infrastructure
               </h1>
-              <p className="text-xl text-black mb-8 max-w-3xl mx-auto">
+              <p className="text-xl text-gray-900 mb-8 max-w-3xl mx-auto">
                 State-of-the-art manufacturing facility in Noida with advanced machinery and quality control systems
               </p>
             

@@ -167,7 +167,7 @@ export default function GetQuote() {
                   <label className="block text-sm font-semibold text-gray-900 mb-2">
                     Upload Project Files (Optional)
                   </label>
-                  <div className="border-2 border-dashed border-gray-300 rounded-lg p-6 text-center hover:border-blue-400 transition-colors">
+                  <div className="border-2 border-dashed border-gray-300 rounded-lg p-6 text-center hover:border-primary transition-colors">
                     <Upload className="w-8 h-8 text-gray-400 mx-auto mb-2" />
                     <p className="text-gray-600 mb-2">Upload drawings, specifications, or project files</p>
                     <input

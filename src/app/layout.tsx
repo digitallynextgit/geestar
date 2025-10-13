@@ -2,6 +2,10 @@ import type { Metadata } from "next";
 import "./globals.css";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
+import { Archivo } from "next/font/google";
+import "@fontsource/zalando-sans-expanded/400.css";
+
+const archivo = Archivo({ subsets: ["latin"], weight: ["400", "500", "600", "700"], variable: "--font-archivo" });
 
 export const metadata: Metadata = {
   title: "Geestar - B2B Industrial Solutions & Equipment",
@@ -15,7 +19,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <body className="antialiased">
+      <body className={`${archivo.className} antialiased`}>
         <Header />
         <main>{children}</main>
         <Footer />

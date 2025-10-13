@@ -45,23 +45,23 @@
 
 :root {
   --radius: 0.625rem;
-  --background: oklch(1 0 0);
-  --foreground: oklch(0.145 0 0);
-  --card: oklch(1 0 0);
-  --card-foreground: oklch(0.145 0 0);
-  --popover: oklch(1 0 0);
-  --popover-foreground: oklch(0.145 0 0);
-  --primary: oklch(0.205 0 0);
-  --primary-foreground: oklch(0.985 0 0);
-  --secondary: oklch(0.97 0 0);
-  --secondary-foreground: oklch(0.205 0 0);
+  --background: #F2F1ED; /* Soft Pearl */
+  --foreground: #161616; /* Obsidian Black */
+  --card: #F2F1ED;
+  --card-foreground: #161616;
+  --popover: #FFFFFF;
+  --popover-foreground: #161616;
+  --primary: #710014; /* Crimson Depth */
+  --primary-foreground: #F2F1ED; /* Soft Pearl on primary */
+  --secondary: #B38F6F; /* Warm Sand */
+  --secondary-foreground: #161616;
   --muted: oklch(0.97 0 0);
   --muted-foreground: oklch(0.556 0 0);
-  --accent: oklch(0.97 0 0);
-  --accent-foreground: oklch(0.205 0 0);
+  --accent: #B38F6F; /* Warm Sand */
+  --accent-foreground: #161616;
   --destructive: oklch(0.577 0.245 27.325);
-  --border: oklch(0.922 0 0);
-  --input: oklch(0.922 0 0);
+  --border: #E2E2E2;
+  --input: #E2E2E2;
   --ring: oklch(0.708 0 0);
   --chart-1: oklch(0.646 0.222 41.116);
   --chart-2: oklch(0.6 0.118 184.704);
@@ -79,20 +79,20 @@
 }
 
 .dark {
-  --background: oklch(0.145 0 0);
-  --foreground: oklch(0.985 0 0);
-  --card: oklch(0.205 0 0);
-  --card-foreground: oklch(0.985 0 0);
-  --popover: oklch(0.205 0 0);
-  --popover-foreground: oklch(0.985 0 0);
-  --primary: oklch(0.922 0 0);
-  --primary-foreground: oklch(0.205 0 0);
-  --secondary: oklch(0.269 0 0);
-  --secondary-foreground: oklch(0.985 0 0);
-  --muted: oklch(0.269 0 0);
-  --muted-foreground: oklch(0.708 0 0);
-  --accent: oklch(0.269 0 0);
-  --accent-foreground: oklch(0.985 0 0);
+  --background: #161616; /* Obsidian Black */
+  --foreground: #F2F1ED; /* Soft Pearl */
+  --card: #1E1E1E;
+  --card-foreground: #F2F1ED;
+  --popover: #1E1E1E;
+  --popover-foreground: #F2F1ED;
+  --primary: #710014; /* Crimson Depth */
+  --primary-foreground: #F2F1ED;
+  --secondary: #B38F6F; /* Warm Sand */
+  --secondary-foreground: #161616;
+  --muted: #222222;
+  --muted-foreground: #BBBBBB;
+  --accent: #B38F6F;
+  --accent-foreground: #161616;
   --destructive: oklch(0.704 0.191 22.216);
   --border: oklch(1 0 0 / 10%);
   --input: oklch(1 0 0 / 15%);
@@ -118,6 +118,7 @@
   }
   body {
     @apply bg-background text-foreground;
+    font-family: "Archivo", "Zalando Sans Expanded", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", "Liberation Sans", sans-serif;
   }
 }
 

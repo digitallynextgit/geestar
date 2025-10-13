@@ -22,7 +22,7 @@ const industries = [
       "Residential Complexes",
       "Industrial Facilities",
     ],
-    color: "bg-blue-50 text-blue-600",
+    color: "bg-secondary/10 text-secondary",
   },
   {
     icon: Hospital,
@@ -35,7 +35,7 @@ const industries = [
       "Laboratory Clean Rooms",
       "Pharmaceutical Manufacturing",
     ],
-    color: "bg-green-50 text-green-600",
+    color: "bg-secondary/10 text-secondary",
   },
   {
     icon: Building2,
@@ -48,7 +48,7 @@ const industries = [
       "Municipal Buildings",
       "Public Libraries",
     ],
-    color: "bg-purple-50 text-purple-600",
+    color: "bg-secondary/10 text-secondary",
   },
   {
     icon: FlaskConical,
@@ -61,7 +61,7 @@ const industries = [
       "Production Facilities",
       "Testing Centers",
     ],
-    color: "bg-orange-50 text-orange-600",
+    color: "bg-secondary/10 text-secondary",
   },
   {
     icon: Train,
@@ -74,7 +74,7 @@ const industries = [
       "Railway Stations",
       "Bus Terminals",
     ],
-    color: "bg-indigo-50 text-indigo-600",
+    color: "bg-secondary/10 text-secondary",
   },
   {
     icon: ShoppingBag,
@@ -87,7 +87,7 @@ const industries = [
       "Food Courts",
       "Entertainment Centers",
     ],
-    color: "bg-red-50 text-red-600",
+    color: "bg-primary/10 text-primary",
   },
 ];
 
@@ -96,13 +96,13 @@ export default function Industries() {
     <div className="min-h-screen bg-white">
       {/* Hero Section */}
       <AnimatedSection animation="fadeInUp">
-        <section className="bg-gradient-to-br from-blue-50 to-indigo-100 h-[100vh] pt-48 rounded-3xl my-2 mx-6">
+        <section className="bg-gradient-to-br from-secondary/10 to-secondary/20 h-[100vh] pt-48 rounded-3xl my-2 mx-6">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="text-center">
               <h1 className="text-4xl md:text-6xl font-bold mb-6">
-                Industries We <span className="text-red-600">Serve</span>
+                Industries We <span className="text-primary">Serve</span>
               </h1>
-              <p className="text-xl md:text-2xl text-black mb-8 max-w-3xl mx-auto">
+              <p className="text-xl md:text-2xl text-gray-900 mb-8 max-w-3xl mx-auto">
                 Delivering tailored air-management solutions across key sectors
                 with precision engineering and industry expertise
               </p>

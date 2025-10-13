@@ -274,7 +274,7 @@ export default function Contact() {
       </section>
 
       {/* Additional Information */}
-      <section className="py-16 bg-blue-600">
+      <section className="py-16 bg-primary">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <AnimatedSection animation="fadeInUp">
             <div className="text-center text-white">
@@ -282,15 +282,15 @@ export default function Contact() {
               <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mt-8">
                 <div>
                   <h3 className="text-xl font-semibold mb-2">20+ Years Experience</h3>
-                  <p className="text-blue-100">Trusted expertise in air distribution solutions</p>
+                  <p className="text-primary-foreground/80">Trusted expertise in air distribution solutions</p>
                 </div>
                 <div>
                   <h3 className="text-xl font-semibold mb-2">MSME Certified</h3>
-                  <p className="text-blue-100">Government registered and quality assured</p>
+                  <p className="text-primary-foreground/80">Government registered and quality assured</p>
                 </div>
                 <div>
                   <h3 className="text-xl font-semibold mb-2">Custom Solutions</h3>
-                  <p className="text-blue-100">Tailored products for your specific needs</p>
+                  <p className="text-primary-foreground/80">Tailored products for your specific needs</p>
                 </div>
               </div>
             </div>

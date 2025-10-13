@@ -61,8 +61,8 @@ const Header = () => {
                   href={`/${item === 'Home' ? '' : item.toLowerCase().replace(' ', '')}`}
                   className={`font-medium transition-colors ${
                     isScrolled
-                      ? 'text-gray-700 hover:text-red-600'
-                      : 'text-gray-900 hover:text-red-600'
+                      ? 'text-gray-700 hover:text-primary'
+                      : 'text-gray-900 hover:text-primary'
                   }`}
                 >
                   {item}
@@ -74,7 +74,7 @@ const Header = () => {
           {/* CTA Button */}
           <div className="hidden md:flex items-center space-x-4">
             <Link href="/quote">
-              <button className="bg-red-600 text-white px-6 py-2 rounded-3xl font-medium hover:bg-red-700 transition-colors">
+              <button className="bg-primary text-primary-foreground px-6 py-2 rounded-3xl font-medium hover:bg-primary/90 transition-colors">
                 Get Quote
               </button>
             </Link>
@@ -85,7 +85,7 @@ const Header = () => {
             <button
               onClick={toggleMenu}
               className={`focus:outline-none ${
-                isScrolled ? 'text-gray-700 hover:text-red-600' : 'text-white hover:text-red-200'
+                isScrolled ? 'text-gray-700 hover:text-primary' : 'text-white hover:text-primary/30'
               }`}
             >
               {isMenuOpen ? <X size={24} /> : <Menu size={24} />}
@@ -102,7 +102,7 @@ const Header = () => {
                   <Link
                     key={item}
                     href={`/${item === 'Home' ? '' : item.toLowerCase().replace(' ', '')}`}
-                    className="block px-3 py-2 text-gray-700 hover:text-red-600 font-medium"
+                    className="block px-3 py-2 text-gray-700 hover:text-primary font-medium"
                     onClick={() => setIsMenuOpen(false)}
                   >
                     {item}
@@ -111,7 +111,7 @@ const Header = () => {
               )}
               <div className="px-3 py-2">
                 <Link href="/quote">
-                  <button className="w-full bg-red-600 text-white px-6 py-2 rounded-lg font-medium hover:bg-red-700 transition-colors">
+                  <button className="w-full bg-primary text-primary-foreground px-6 py-2 rounded-lg font-medium hover:bg-primary/90 transition-colors">
                     Get Quote
                   </button>
                 </Link>

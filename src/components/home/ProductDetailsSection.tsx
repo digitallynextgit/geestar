@@ -60,7 +60,7 @@ const productDetails = {
   circular: {
     title: "Circular Diffusers",
     description: "Uniform 360° air throw, ceiling-hugging swirl design with removable core.",
-    icon: <Fan className="w-6 h-6 text-red-600" />,
+    icon: <Fan className="w-6 h-6 text-primary" />,
     specifications: {
       "Air Flow Range": "50-2000 CFM",
       "Neck Diameter": "4\", 6\", 8\", 10\", 12\"",
@@ -90,7 +90,7 @@ const productDetails = {
   jet: {
     title: "Jet Diffusers",
     description: "Long-throw, high-velocity airflow ideal for large spaces.",
-    icon: <Wind className="w-6 h-6 text-red-600" />,
+    icon: <Wind className="w-6 h-6 text-primary" />,
     specifications: {
       "Air Flow Range": "100-5000 CFM",
       "Neck Diameter": "6\", 8\", 10\", 12\", 14\", 16\"",
@@ -120,7 +120,7 @@ const productDetails = {
   spot: {
     title: "Spot Diffusers",
     description: "Precise local cooling—compact & adjustable.",
-    icon: <Target className="w-6 h-6 text-red-600" />,
+    icon: <Target className="w-6 h-6 text-primary" />,
     specifications: {
       "Air Flow Range": "25-800 CFM",
       "Neck Diameter": "3\", 4\", 5\", 6\", 8\"",
@@ -180,7 +180,7 @@ const productDetails = {
   swirl: {
     title: "Swirl Diffusers",
     description: "Swirl pattern air distribution with aesthetic appeal.",
-    icon: <Sparkles className="w-6 h-6 text-red-600" />,
+    icon: <Sparkles className="w-6 h-6 text-primary" />,
     specifications: {
       "Air Flow Range": "75-2500 CFM",
       "Neck Diameter": "6\", 8\", 10\", 12\", 14\"",
@@ -240,7 +240,7 @@ const productDetails = {
   damper: {
     title: "Pressure Relief Dampers",
     description: "Automatic pressure regulation for system protection.",
-    icon: <Gauge className="w-6 h-6 text-red-600" />,
+    icon: <Gauge className="w-6 h-6 text-primary" />,
     specifications: {
       "Air Flow Range": "200-8000 CFM",
       "Duct Size": "6\", 8\", 10\", 12\", 14\", 16\", 18\", 20\"",
@@ -386,7 +386,7 @@ function ProductDetailCard({ productType }: { productType: string }) {
   return (
     <div className="bg-white rounded-2xl overflow-hidden border border-gray-300">
       {/* Header with 3D Model */}
-      <div className="bg-gradient-to-br from-gray-50 to-blue-50 p-8">
+      <div className="bg-gradient-to-br from-secondary/10 to-secondary/20 p-8">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
           <div>
             <div className="flex items-center gap-3 mb-4">
@@ -395,7 +395,7 @@ function ProductDetailCard({ productType }: { productType: string }) {
             </div>
             <p className="text-lg text-gray-600 mb-6">{product.description}</p>
             <Link href="/quote">
-              <button className="bg-red-600 hover:bg-red-700 text-white px-8 py-3 rounded-lg font-semibold transition-colors duration-300 flex items-center gap-2">
+              <button className="bg-primary hover:bg-primary/90 text-primary-foreground px-8 py-3 rounded-lg font-semibold transition-colors duration-300 flex items-center gap-2">
                 <Quote className="w-5 h-5" />
                 Get a Quote
                 <ArrowRight className="w-5 h-5" />
@@ -455,8 +455,8 @@ function ProductDetailCard({ productType }: { productType: string }) {
         {activeTab === 'applications' && (
           <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
             {product.applications.map((application, index) => (
-              <div key={index} className="flex items-center gap-3 p-4 bg-green-50 rounded-lg">
-                <CheckCircle className="w-5 h-5 text-green-600 flex-shrink-0" />
+              <div key={index} className="flex items-center gap-3 p-4 bg-secondary/10 rounded-lg">
+                <CheckCircle className="w-5 h-5 text-primary flex-shrink-0" />
                 <span className="text-gray-800">{application}</span>
               </div>
             ))}
@@ -480,15 +480,15 @@ function ProductDetailCard({ productType }: { productType: string }) {
               <h4 className="font-semibold text-gray-900 mb-4">Standard Sizes</h4>
               <div className="flex flex-wrap gap-3">
                 {product.sizeRanges.standard.map((size, index) => (
-                  <span key={index} className="bg-blue-100 text-blue-800 px-4 py-2 rounded-full font-medium">
+                  <span key={index} className="bg-secondary/20 text-secondary px-4 py-2 rounded-full font-medium">
                     {size}
                   </span>
                 ))}
               </div>
             </div>
-            <div className="bg-yellow-50 border border-yellow-200 rounded-lg p-6">
-              <h4 className="font-semibold text-yellow-800 mb-2">Custom Sizes Available</h4>
-              <p className="text-yellow-700">{product.sizeRanges.custom}</p>
+            <div className="bg-secondary/10 border border-secondary/30 rounded-lg p-6">
+              <h4 className="font-semibold text-secondary mb-2">Custom Sizes Available</h4>
+              <p className="text-secondary">{product.sizeRanges.custom}</p>
             </div>
           </div>
         )}
@@ -508,7 +508,7 @@ export default function ProductDetailsSection() {
         <AnimatedSection animation="fadeInUp">
           <div className="text-center mb-16">
             <h2 className="text-4xl md:text-5xl font-bold text-gray-900 mb-6">
-              Detailed Product <span className="text-red-600">Specifications</span>
+              Detailed Product <span className="text-primary">Specifications</span>
             </h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto">
               Comprehensive specifications, applications, and customization options for all our air distribution products.

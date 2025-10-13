@@ -48,9 +48,9 @@ export default function CircularDiffusers() {
       <section className="bg-gray-50 py-4 border-b">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex items-center text-sm text-gray-600">
-            <Link href="/" className="hover:text-blue-600">Home</Link>
+            <Link href="/" className="hover:text-primary">Home</Link>
             <span className="mx-2">/</span>
-            <Link href="/products" className="hover:text-blue-600">Products</Link>
+            <Link href="/products" className="hover:text-primary">Products</Link>
             <span className="mx-2">/</span>
             <span className="text-gray-900">Circular Diffusers</span>
           </div>
@@ -58,12 +58,12 @@ export default function CircularDiffusers() {
       </section>
 
       {/* Hero Section */}
-      <section className="bg-gradient-to-br from-blue-50 to-indigo-100 py-16">
+      <section className="bg-gradient-to-br from-secondary/10 to-secondary/20 py-16">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <AnimatedSection animation="fadeInUp">
             <div className="flex items-center mb-6">
               <Link href="/products">
-                <button className="flex items-center text-blue-600 hover:text-blue-700 font-medium">
+                <button className="flex items-center text-primary hover:text-primary/90 font-medium">
                   <ArrowLeft className="w-5 h-5 mr-2" />
                   Back to Products
                 </button>
@@ -72,11 +72,11 @@ export default function CircularDiffusers() {
             <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
               <div>
                 <div className="flex items-center mb-4">
-                  <div className="w-16 h-16 bg-red-100 rounded-lg flex items-center justify-center mr-4">
-                    <Wind className="w-8 h-8 text-red-600" />
+                  <div className="w-16 h-16 bg-primary/10 rounded-lg flex items-center justify-center mr-4">
+                  <Wind className="w-8 h-8 text-primary" />
                   </div>
                   <h1 className="text-4xl md:text-5xl font-bold text-gray-900">
-                    Circular <span className="text-red-600">Diffusers</span>
+                    Circular <span className="text-primary">Diffusers</span>
                   </h1>
                 </div>
                 <p className="text-xl text-gray-600 leading-relaxed mb-6">
@@ -85,7 +85,7 @@ export default function CircularDiffusers() {
                 </p>
                 <div className="flex flex-col sm:flex-row gap-4">
                   <Link href="/quote">
-                    <button className="bg-red-600 text-white px-6 py-3 rounded-lg font-semibold hover:bg-red-700 transition-colors flex items-center justify-center">
+                    <button className="bg-primary text-primary-foreground px-6 py-3 rounded-lg font-semibold hover:bg-primary/90 transition-colors flex items-center justify-center">
                       <Phone className="mr-2 w-5 h-5" />
                       Get Quote
                     </button>
@@ -228,12 +228,12 @@ export default function CircularDiffusers() {
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Link href="/quote">
-                <button className="bg-white text-blue-600 px-8 py-4 rounded-lg font-semibold hover:bg-gray-100 transition-colors">
+                <button className="bg-white text-primary px-8 py-4 rounded-lg font-semibold hover:bg-gray-100 transition-colors">
                   Get Custom Quote
                 </button>
               </Link>
               <a href="tel:+919818745945">
-                <button className="border-2 border-white text-white px-8 py-4 rounded-lg font-semibold hover:bg-white hover:text-blue-600 transition-colors">
+                <button className="border-2 border-white text-white px-8 py-4 rounded-lg font-semibold hover:bg-white hover:text-primary transition-colors">
                   Call +91 98187 45945
                 </button>
               </a>

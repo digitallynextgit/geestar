@@ -77,7 +77,7 @@ export default function WhyChooseSection() {
                     <div className="flex justify-between space-x-4">
                       {/* Back Icon */}
                       <button className="p-2 rounded-full transition">
-                        <ArrowLeft className="w-5 h-5 text-red-700" />
+                        <ArrowLeft className="w-5 h-5 text-primary" />
                       </button>
 
                       {/* Home Icon */}

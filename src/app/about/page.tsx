@@ -8,24 +8,24 @@ import Image from "next/image";
 export default function About() {
   const differentiators = [
     {
-      icon: <Clock className="w-8 h-8 text-red-600" />,
+      icon: <Clock className="w-8 h-8 text-primary" />,
       title: "Two Decades of Expertise",
       description:
         "Industrial, commercial & clean-room HVAC solutions since 2000",
     },
     {
-      icon: <Globe className="w-8 h-8 text-red-600" />,
+      icon: <Globe className="w-8 h-8 text-primary" />,
       title: "Make in India",
       description:
         "Committed to sustainability and local manufacturing excellence",
     },
     {
-      icon: <Award className="w-8 h-8 text-red-600" />,
+      icon: <Award className="w-8 h-8 text-primary" />,
       title: "MSME/Udyam Certified",
       description: "Strict internal QC & component testing protocols",
     },
     {
-      icon: <Users className="w-8 h-8 text-red-600" />,
+      icon: <Users className="w-8 h-8 text-primary" />,
       title: "Leadership Excellence",
       description:
         "Engineering roots with international exposure and domain knowledge",
@@ -35,12 +35,12 @@ export default function About() {
   return (
     <div className="min-h-screen">
       {/* Hero Section */}
-      <section className="bg-gradient-to-br from-blue-50 to-indigo-100 h-[100vh] pt-48 rounded-3xl my-2 mx-6">
+      <section className=" h-[100vh] pt-48 rounded-3xl my-2 mx-6">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <AnimatedSection animation="fadeInUp">
             <div className="text-center flex flex-col justify-center items-center">
               <h1 className="text-4xl md:text-6xl font-bold text-gray-900 mb-6">
-                About <span className="text-red-600">GEE STAR</span>
+                About <span className="text-primary">GEE STAR</span>
               </h1>
               <p className="text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed">
                 Continuing a legacy of precision, quality & innovative air
@@ -75,7 +75,7 @@ export default function About() {
 
             <AnimatedSection animation="fadeInRight" delay={0.2}>
               <div>
-                <div className="flex flex-col lg:flex-row justify-between items-stretch gap-6">
+                <div className="flex flex-col  lg:flex-row justify-between items-stretch gap-6">
                   {[
                     { label: "Established", value: "2000" },
                     { label: "Product Range", value: "35+" },
@@ -84,7 +84,7 @@ export default function About() {
                   ].map((item, i) => (
                     <div
                       key={i}
-                      className="flex-1 flex flex-col justify-between text-left bg-gradient-to-br from-blue-50 to-indigo-100 rounded-2xl p-8 min-h-[300px] min-w-[250px]"
+                      className="flex-1 flex flex-col bg-background justify-between text-left bg-soft rounded-2xl p-8 min-h-[300px] min-w-[250px]"
                     >
                       <div className="text-gray-900 text-lg font-semibold">
                         {item.label}
@@ -102,7 +102,7 @@ export default function About() {
       </section>
 
       {/* Our Differentiators */}
-      <section className="py-20 bg-gray-50">
+      <section className="py-20 bg-secondary">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <AnimatedSection animation="fadeInUp">
             <div className="text-center mb-16">

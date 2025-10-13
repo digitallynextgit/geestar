@@ -7,12 +7,12 @@ import AnimatedSection from "@/components/AnimatedSection";
 export default function HeroSection() {
   return (
     <section className="max-w-[95vw] mx-auto">
-      <div className="px-4 sm:px-6 lg:px-8 bg-gradient-to-br from-red-50 to-red-100 h-[90vh] pt-32 rounded-3xl">
+      <div className="px-4 sm:px-6 lg:px-8 bg-secondary/20 h-[90vh] pt-32 rounded-3xl">
         <div className="grid grid-cols-1 gap-12 items-center max-w-7xl mx-auto">
           <AnimatedSection animation="fadeInLeft">
             <h1 className="text-4xl md:text-5xl font-bold leading-14 text-center text-gray-900 mb-6">
               Delivering Precision in
-              <span className="text-red-600">
+              <span className="text-primary">
                 <br /> Air Distribution
               </span>
               <br />
@@ -24,11 +24,11 @@ export default function HeroSection() {
               across India.
             </p>
             <div className="flex flex-col sm:flex-row justify-center items-center gap-4 text-sm">
-              <button className="bg-red-600 text-white px-4 py-3 rounded-3xl font-semibold hover:bg-red-700 transition-colors flex items-center justify-center">
+              <button className="bg-primary text-primary-foreground px-4 py-3 rounded-3xl font-semibold hover:bg-primary/90 transition-colors flex items-center justify-center">
                 Get a Quote
                 <ArrowRight className="ml-2 w-5 h-5" />
               </button>
-              <button className="border-2 border-red-600 text-red-600 px-4 py-3 rounded-3xl font-semibold hover:bg-red-50 transition-colors">
+              <button className="border-2 border-primary text-primary px-4 py-3 rounded-3xl font-semibold hover:bg-secondary/20 transition-colors">
                 View Products
               </button>
             </div>
