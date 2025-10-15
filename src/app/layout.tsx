@@ -12,6 +12,7 @@ export const metadata: Metadata = {
   description: "Premier destination for B2B industrial solutions, equipment, and professional services. Excellence in every project.",
 };
 
+
 export default function RootLayout({
   children,
 }: Readonly<{
