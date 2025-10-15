@@ -6,7 +6,7 @@ import AnimatedSection from "@/components/AnimatedSection";
 
 export default function ClientSection() {
   const clients = [
-    { name: "Systemair India Pvt Ltd", logo: "/images/clients/systemair.svg" },
+    { name: "Systemair India Pvt Ltd", logo: "/images/clients/systemair.webp" },
     {
       name: "Manatec Electronics Pvt Ltd",
       logo: "/images/clients/manatec.webp",
