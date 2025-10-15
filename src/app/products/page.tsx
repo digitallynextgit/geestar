@@ -11,7 +11,7 @@ export default function Products() {
   return (
     <div className="min-h-screen">
       {/* Hero Section */}
-    <section className="bg-gradient-to-br from-secondary/10 to-secondary/20 h-[100vh] pt-48 rounded-3xl my-2 mx-6">
+    <section className="bg-[#F5F2E8] h-[100vh] pt-48 rounded-3xl my-2 mx-6">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <AnimatedSection animation="fadeInUp">
             <div className="text-center">
@@ -24,11 +24,11 @@ export default function Products() {
               </p>
             </div>
             <Image
-              src="/images/about.webp"
+              src="/images/banners/products.webp"
               alt="About GEE STAR"
               width={1200}
               height={100}
-              className="w-[50vw] h-full ml-[15vw]"
+              className="w-[30vw] h-full ml-[22vw]"
             />
           </AnimatedSection>
         </div>

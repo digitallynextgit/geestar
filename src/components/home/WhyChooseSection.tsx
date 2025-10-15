@@ -8,22 +8,22 @@ import AnimatedSection from "@/components/AnimatedSection";
 export default function WhyChooseSection() {
   const whyChooseUs = [
     {
-      icon: <Clock className="w-8 h-8 text-red-600" />,
+      icon: <Clock className="w-8 h-8 text-primary" />,
       title: "20+ Years Expertise",
       description: "Two decades of precision in air distribution solutions.",
     },
     {
-      icon: <Shield className="w-8 h-8 text-red-600" />,
+      icon: <Shield className="w-8 h-8 text-primary" />,
       title: "High-Grade Materials",
       description: "Premium aluminium & CRC with corrosion-resistant finishes.",
     },
     {
-      icon: <CheckCircle className="w-8 h-8 text-red-600" />,
+      icon: <CheckCircle className="w-8 h-8 text-primary" />,
       title: "Custom & On-Time",
       description: "Tailored solutions delivered when you need them.",
     },
     {
-      icon: <Award className="w-8 h-8 text-red-600" />,
+      icon: <Award className="w-8 h-8 text-primary" />,
       title: "Make in India",
       description: "MSME/Udyam Registered with sustainability commitment.",
     },

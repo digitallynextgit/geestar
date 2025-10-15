@@ -38,7 +38,7 @@ export default function ClientSection() {
                   alt={client.name}
                   width={150}
                   height={150}
-                  className="bg-gray-100 rounded-3xl p-4"
+                  className="bg-secondary/80 rounded-3xl p-4"
                 />
               </div>
             ))}

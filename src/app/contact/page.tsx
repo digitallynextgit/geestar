@@ -3,6 +3,9 @@
 import React, { useState } from 'react';
 import { MapPin, Phone, Mail, Clock, Send, MessageCircle } from 'lucide-react';
 import AnimatedSection from '@/components/AnimatedSection';
+import Image from 'next/image';
+
+
 
 export default function Contact() {
   const [formData, setFormData] = useState({
@@ -31,22 +34,22 @@ export default function Contact() {
 
   const contactInfo = [
     {
-      icon: <MapPin className="w-6 h-6 text-blue-600" />,
+      icon: <MapPin className="w-6 h-6 text-[#710014]" />,
       title: 'Address',
       details: ['B-121 & B-122, Sector 6', 'Noida – 201301', 'Uttar Pradesh, India']
     },
     {
-      icon: <Phone className="w-6 h-6 text-blue-600" />,
+      icon: <Phone className="w-6 h-6 text-[#710014]" />,
       title: 'Phone',
       details: ['+91 98187 45945', '+91 95827 52626']
     },
     {
-      icon: <Mail className="w-6 h-6 text-blue-600" />,
+      icon: <Mail className="w-6 h-6 text-[#710014]" />,
       title: 'Email',
       details: ['geestar2000@gmail.com']
     },
     {
-      icon: <Clock className="w-6 h-6 text-blue-600" />,
+      icon: <Clock className="w-6 h-6 text-[#710014]" />,
       title: 'Business Hours',
       details: ['Monday - Saturday: 9:00 AM - 6:00 PM', 'Sunday: Closed']
     }
@@ -55,36 +58,43 @@ export default function Contact() {
   return (
     <div className="min-h-screen">
       {/* Hero Section */}
-      <section className="bg-gradient-to-br from-blue-50 to-indigo-100 py-16">
+      <section className="bg-white h-[100vh] pt-48 rounded-3xl my-2 mx-6">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <AnimatedSection animation="fadeInUp">
             <div className="text-center">
-              <h1 className="text-4xl md:text-6xl font-bold text-gray-900 mb-6">
-            Contact <span className="text-red-600">Us</span>
+              <h1 className="text-4xl md:text-6xl font-bold text-[#161616] mb-6">
+            Contact <span className="text-[#710014]">Us</span>
           </h1>
-              <p className="text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed">
+              <p className="text-xl text-[#161616]/80 max-w-3xl mx-auto leading-relaxed">
                 Get in touch with our experts for custom air distribution solutions, 
                 technical support, and rapid quote requests.
               </p>
+              <Image
+              src="/images/banners/contact.webp"
+              alt="Contact GEE STAR"
+              width={1200}
+              height={100}
+              className="w-[30vw] h-full ml-[22vw]"
+            />
             </div>
           </AnimatedSection>
         </div>
       </section>
 
       {/* Contact Information Cards */}
-      <section className="py-16 bg-white">
+      <section className="py-16 bg-[#F2F1ED]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
             {contactInfo.map((info, index) => (
               <AnimatedSection key={index} animation="scaleIn" delay={index * 0.1}>
-                <div className="bg-gray-50 rounded-xl p-6 text-center hover:shadow-lg transition-shadow">
-                  <div className="w-16 h-16 bg-red-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                <div className="bg-white rounded-xl p-6 text-center hover:shadow-lg transition-shadow">
+                  <div className="w-16 h-16 bg-[#B38F6F]/20 rounded-full flex items-center justify-center mx-auto mb-4">
                     {info.icon}
                   </div>
-                  <h3 className="text-lg font-semibold text-gray-900 mb-3">{info.title}</h3>
+                  <h3 className="text-lg font-semibold text-[#161616] mb-3">{info.title}</h3>
                   <div className="space-y-1">
                     {info.details.map((detail, idx) => (
-                      <p key={idx} className="text-gray-600">{detail}</p>
+                      <p key={idx} className="text-[#161616]/70">{detail}</p>
                     ))}
                   </div>
                 </div>
@@ -95,21 +105,21 @@ export default function Contact() {
       </section>
 
       {/* Main Content - Form and Map */}
-      <section className="py-16 bg-gray-50">
+      <section className="py-16 bg-[#F2F1ED]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12">
             {/* Contact Form */}
             <AnimatedSection animation="fadeInUp">
               <div className="bg-white rounded-2xl shadow-xl p-8">
-                <h2 className="text-2xl font-bold text-gray-900 mb-6">Send us an Enquiry</h2>
-                <p className="text-gray-600 mb-6">
+                <h2 className="text-2xl font-bold text-[#161616] mb-6">Send us an Enquiry</h2>
+                <p className="text-[#161616]/80 mb-6">
                   Fill out the form below for project scope discussions and rapid quote requests.
                 </p>
                 
                 <form onSubmit={handleSubmit} className="space-y-6">
                   <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                     <div>
-                      <label className="block text-sm font-semibold text-gray-900 mb-2">
+                      <label className="block text-sm font-semibold text-[#161616] mb-2">
                         Full Name *
                       </label>
                       <input
@@ -118,11 +128,11 @@ export default function Contact() {
                         value={formData.name}
                         onChange={handleInputChange}
                         required
-                        className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent"
+                        className="w-full px-4 py-3 border border-[#B38F6F] rounded-lg focus:ring-2 focus:ring-[#710014] focus:border-transparent"
                       />
                     </div>
                     <div>
-                      <label className="block text-sm font-semibold text-gray-900 mb-2">
+                      <label className="block text-sm font-semibold text-[#161616] mb-2">
                         Email Address *
                       </label>
                       <input
@@ -131,14 +141,14 @@ export default function Contact() {
                         value={formData.email}
                         onChange={handleInputChange}
                         required
-                        className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent"
+                        className="w-full px-4 py-3 border border-[#B38F6F] rounded-lg focus:ring-2 focus:ring-[#710014] focus:border-transparent"
                       />
                     </div>
                   </div>
 
                   <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                     <div>
-                      <label className="block text-sm font-semibold text-gray-900 mb-2">
+                      <label className="block text-sm font-semibold text-[#161616] mb-2">
                         Phone Number *
                       </label>
                       <input
@@ -147,11 +157,11 @@ export default function Contact() {
                         value={formData.phone}
                         onChange={handleInputChange}
                         required
-                        className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent"
+                        className="w-full px-4 py-3 border border-[#B38F6F] rounded-lg focus:ring-2 focus:ring-[#710014] focus:border-transparent"
                       />
                     </div>
                     <div>
-                      <label className="block text-sm font-semibold text-gray-900 mb-2">
+                      <label className="block text-sm font-semibold text-[#161616] mb-2">
                         Company Name
                       </label>
                       <input
@@ -159,13 +169,13 @@ export default function Contact() {
                         name="company"
                         value={formData.company}
                         onChange={handleInputChange}
-                        className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent"
+                        className="w-full px-4 py-3 border border-[#B38F6F] rounded-lg focus:ring-2 focus:ring-[#710014] focus:border-transparent"
                       />
                     </div>
                   </div>
 
                   <div>
-                    <label className="block text-sm font-semibold text-gray-900 mb-2">
+                    <label className="block text-sm font-semibold text-[#161616] mb-2">
                       Project Scope
                     </label>
                     <input
@@ -174,12 +184,12 @@ export default function Contact() {
                       value={formData.projectScope}
                       onChange={handleInputChange}
                       placeholder="e.g., HVAC installation for 50-room hotel"
-                      className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent"
+                      className="w-full px-4 py-3 border border-[#B38F6F] rounded-lg focus:ring-2 focus:ring-[#710014] focus:border-transparent"
                     />
                   </div>
 
                   <div>
-                    <label className="block text-sm font-semibold text-gray-900 mb-2">
+                    <label className="block text-sm font-semibold text-[#161616] mb-2">
                       Message *
                     </label>
                     <textarea
@@ -189,13 +199,13 @@ export default function Contact() {
                       rows={5}
                       required
                       placeholder="Describe your requirements, timeline, or any specific questions..."
-                      className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent"
+                      className="w-full px-4 py-3 border border-[#B38F6F] rounded-lg focus:ring-2 focus:ring-[#710014] focus:border-transparent"
                     />
                   </div>
 
                   <button
                     type="submit"
-                    className="w-full bg-red-600 text-white py-4 px-6 rounded-lg font-semibold hover:bg-red-700 transition-colors flex items-center justify-center"
+                    className="w-full bg-[#710014] text-[#F2F1ED] py-4 px-6 rounded-lg font-semibold hover:bg-[#B38F6F] transition-colors flex items-center justify-center"
                   >
                     <Send className="mr-2 w-5 h-5" />
                     Send Enquiry
@@ -210,8 +220,8 @@ export default function Contact() {
                 {/* Google Map Embed */}
                 <div className="bg-white rounded-2xl shadow-xl overflow-hidden">
                   <div className="p-6 border-b">
-                    <h3 className="text-xl font-semibold text-gray-900">Our Location</h3>
-                    <p className="text-gray-600 mt-1">Visit our manufacturing facility in Noida</p>
+                    <h3 className="text-xl font-semibold text-[#161616]">Our Location</h3>
+                    <p className="text-[#161616]/70 mt-1">Visit our manufacturing facility in Noida</p>
                   </div>
                   <div className="h-80">
                     <iframe
@@ -229,27 +239,27 @@ export default function Contact() {
 
                 {/* Quick Contact Options */}
                 <div className="bg-white rounded-2xl shadow-xl p-6">
-                  <h3 className="text-xl font-semibold text-gray-900 mb-4">Quick Contact</h3>
+                  <h3 className="text-xl font-semibold text-[#161616] mb-4">Quick Contact</h3>
                   <div className="space-y-4">
                     <a
                       href="tel:+919818745945"
-                      className="flex items-center p-4 bg-blue-50 rounded-lg hover:bg-blue-100 transition-colors"
+                      className="flex items-center p-4 bg-[#F2F1ED] rounded-lg hover:bg-[#B38F6F]/20 transition-colors"
                     >
-                      <Phone className="w-6 h-6 text-blue-600 mr-4" />
+                      <Phone className="w-6 h-6 text-[#710014] mr-4" />
                       <div>
-                        <p className="font-semibold text-gray-900">Call Now</p>
-                        <p className="text-blue-600">+91 98187 45945</p>
+                        <p className="font-semibold text-[#161616]">Call Now</p>
+                        <p className="text-[#710014]">+91 98187 45945</p>
                       </div>
                     </a>
                     
                     <a
                       href="mailto:geestar2000@gmail.com"
-                      className="flex items-center p-4 bg-green-50 rounded-lg hover:bg-green-100 transition-colors"
+                      className="flex items-center p-4 bg-[#F2F1ED] rounded-lg hover:bg-[#B38F6F]/20 transition-colors"
                     >
-                      <Mail className="w-6 h-6 text-green-600 mr-4" />
+                      <Mail className="w-6 h-6 text-[#710014] mr-4" />
                       <div>
-                        <p className="font-semibold text-gray-900">Email Us</p>
-                        <p className="text-green-600">geestar2000@gmail.com</p>
+                        <p className="font-semibold text-[#161616]">Email Us</p>
+                        <p className="text-[#710014]">geestar2000@gmail.com</p>
                       </div>
                     </a>
                     
@@ -257,12 +267,12 @@ export default function Contact() {
                       href="https://wa.me/919818745945?text=Hi%20GEE%20STAR!%20I%20need%20information%20about%20your%20air%20distribution%20products."
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="flex items-center p-4 bg-green-50 rounded-lg hover:bg-green-100 transition-colors"
+                      className="flex items-center p-4 bg-[#F2F1ED] rounded-lg hover:bg-[#B38F6F]/20 transition-colors"
                     >
-                      <MessageCircle className="w-6 h-6 text-green-600 mr-4" />
+                      <MessageCircle className="w-6 h-6 text-[#710014] mr-4" />
                       <div>
-                        <p className="font-semibold text-gray-900">WhatsApp</p>
-                        <p className="text-green-600">Instant Communication</p>
+                        <p className="font-semibold text-[#161616]">WhatsApp</p>
+                        <p className="text-[#710014]">Instant Communication</p>
                       </div>
                     </a>
                   </div>
@@ -274,23 +284,23 @@ export default function Contact() {
       </section>
 
       {/* Additional Information */}
-      <section className="py-16 bg-primary">
+      <section className="py-16 bg-[#161616]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <AnimatedSection animation="fadeInUp">
-            <div className="text-center text-white">
+            <div className="text-center text-[#F2F1ED]">
               <h2 className="text-3xl font-bold mb-4">Why Choose GEE STAR?</h2>
               <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mt-8">
                 <div>
                   <h3 className="text-xl font-semibold mb-2">20+ Years Experience</h3>
-                  <p className="text-primary-foreground/80">Trusted expertise in air distribution solutions</p>
+                  <p className="text-[#F2F1ED]/80">Trusted expertise in air distribution solutions</p>
                 </div>
                 <div>
                   <h3 className="text-xl font-semibold mb-2">MSME Certified</h3>
-                  <p className="text-primary-foreground/80">Government registered and quality assured</p>
+                  <p className="text-[#F2F1ED]/80">Government registered and quality assured</p>
                 </div>
                 <div>
                   <h3 className="text-xl font-semibold mb-2">Custom Solutions</h3>
-                  <p className="text-primary-foreground/80">Tailored products for your specific needs</p>
+                  <p className="text-[#F2F1ED]/80">Tailored products for your specific needs</p>
                 </div>
               </div>
             </div>

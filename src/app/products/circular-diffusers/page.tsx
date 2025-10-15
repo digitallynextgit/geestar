@@ -50,7 +50,7 @@ export default function CircularDiffusers() {
           <div className="flex items-center text-sm text-gray-600">
             <Link href="/" className="hover:text-primary">Home</Link>
             <span className="mx-2">/</span>
-            <Link href="/products" className="hover:text-primary">Products</Link>
+            <span className="text-gray-700">Products</span>
             <span className="mx-2">/</span>
             <span className="text-gray-900">Circular Diffusers</span>
           </div>
@@ -62,10 +62,10 @@ export default function CircularDiffusers() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <AnimatedSection animation="fadeInUp">
             <div className="flex items-center mb-6">
-              <Link href="/products">
+              <Link href="/">
                 <button className="flex items-center text-primary hover:text-primary/90 font-medium">
                   <ArrowLeft className="w-5 h-5 mr-2" />
-                  Back to Products
+                  Back to Home
                 </button>
               </Link>
             </div>

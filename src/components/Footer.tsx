@@ -50,11 +50,7 @@ const Footer = () => {
                   About Us
                 </Link>
               </li>
-              <li>
-                <Link href="/products" className="text-primary-foreground/80 hover:text-primary-foreground transition-colors">
-                  Products
-                </Link>
-              </li>
+              {/* Removed Products index link now that we use slug-based pages */}
               <li>
                 <Link href="/industries" className="text-primary-foreground/80 hover:text-primary-foreground transition-colors">
                   Industries Served
@@ -78,27 +74,27 @@ const Footer = () => {
             <h3 className="text-lg font-semibold mb-4">Our Products</h3>
             <ul className="space-y-3">
               <li>
-                <Link href="/products/circular-diffusers" className="text-primary-foreground/80 hover:text-primary-foreground transition-colors">
+                <Link href="/products/circular" className="text-primary-foreground/80 hover:text-primary-foreground transition-colors">
                   Circular Diffusers
                 </Link>
               </li>
               <li>
-                <Link href="/products" className="text-primary-foreground/80 hover:text-primary-foreground transition-colors">
+                <Link href="/products/jet" className="text-primary-foreground/80 hover:text-primary-foreground transition-colors">
                   Jet Diffusers
                 </Link>
               </li>
               <li>
-                <Link href="/products" className="text-primary-foreground/80 hover:text-primary-foreground transition-colors">
+                <Link href="/products/airshower" className="text-primary-foreground/80 hover:text-primary-foreground transition-colors">
                   Air Showers
                 </Link>
               </li>
               <li>
-                <Link href="/products" className="text-primary-foreground/80 hover:text-primary-foreground transition-colors">
+                <Link href="/products/butterfly" className="text-primary-foreground/80 hover:text-primary-foreground transition-colors">
                   Dampers
                 </Link>
               </li>
               <li>
-                <Link href="/products" className="text-primary-foreground/80 hover:text-primary-foreground transition-colors">
+                <Link href="/products/exhaust" className="text-primary-foreground/80 hover:text-primary-foreground transition-colors">
                   Exhaust Valves
                 </Link>
               </li>
@@ -144,7 +140,7 @@ const Footer = () => {
             {/* Certifications & Badges */}
             <div className="flex items-center space-x-6">
               {/* MSME Badge */}
-              <div className="flex items-center bg-white bg-opacity-10 rounded-lg px-3 py-2">
+              <div className="flex items-center  rounded-lg px-3 py-2">
                 <div className="text-xs font-semibold">
                   <div className="text-primary-foreground">MSME</div>
                   <div className="text-primary-foreground/70">CERTIFIED</div>
@@ -152,7 +148,7 @@ const Footer = () => {
               </div>
               
               {/* Make in India Badge */}
-              <div className="flex items-center bg-white bg-opacity-10 rounded-lg px-3 py-2">
+              <div className="flex items-center  rounded-lg px-3 py-2">
                 <div className="text-xs font-semibold">
                   <div className="text-white">MAKE IN</div>
                   <div className="text-red-200">INDIA</div>
@@ -160,7 +156,7 @@ const Footer = () => {
               </div>
               
               {/* Udyam Registration */}
-              <div className="flex items-center bg-white bg-opacity-10 rounded-lg px-3 py-2">
+              <div className="flex items-center  rounded-lg px-3 py-2">
                 <div className="text-xs font-semibold">
                   <div className="text-white">UDYAM</div>
                   <div className="text-red-200">REGISTERED</div>

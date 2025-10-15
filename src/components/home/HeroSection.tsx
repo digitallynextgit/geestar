@@ -41,7 +41,7 @@ export default function HeroSection() {
             <div className="bg-white rounded-3xl shadow-2xl py-4 px-6">
               <div className="flex items-center justify-center gap-6">
                 <div className="text-center">
-                  <div className="text-xl font-bold text-red-600 mb-2">
+                  <div className="text-xl font-bold text-primary mb-2">
                     20+
                   </div>
                   <div className="text-gray-600 text-base">
@@ -49,21 +49,21 @@ export default function HeroSection() {
                   </div>
                 </div>
                 <div className="text-center">
-                  <div className="text-xl font-bold text-red-600 mb-2">
-                    500+
+                  <div className="text-xl font-bold text-primary mb-2">
+                    High‑Grade
                   </div>
                   <div className="text-gray-600 text-base">
-                    Projects Delivered
+                     Aluminium & CRC
                   </div>
                 </div>
                 <div className="text-center">
-                  <div className="text-xl font-bold text-red-600 mb-2">
+                  <div className="text-xl font-bold text-primary mb-2">
                     MSME
                   </div>
                   <div className="text-gray-600 text-base">Certified</div>
                 </div>
                 <div className="text-center">
-                  <div className="text-xl font-bold text-red-600 mb-2">
+                  <div className="text-xl font-bold text-primary mb-2">
                     100%
                   </div>
                   <div className="text-gray-600 text-base">Make in India</div>

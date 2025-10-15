@@ -6,7 +6,7 @@ import AnimatedSection from "@/components/AnimatedSection";
 
 export default function CTASection() {
   return (
-    <section className="py-20 bg-red-600">
+    <section className="py-20 bg-secondary">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
         <AnimatedSection animation="scaleIn">
           <h2 className="text-3xl md:text-4xl font-bold text-white mb-4">
@@ -17,7 +17,7 @@ export default function CTASection() {
             products tailored to your project needs
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <button className="bg-white text-red-600 px-8 py-4 rounded-lg font-semibold hover:bg-gray-100 transition-colors flex items-center justify-center">
+            <button className="bg-white text-primary px-8 py-4 rounded-lg font-semibold hover:bg-gray-100 transition-colors flex items-center justify-center">
               <Phone className="mr-2 w-5 h-5" />
               Call +91 98187 45945
             </button>

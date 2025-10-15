@@ -3,6 +3,10 @@
 import AnimatedSection from '@/components/AnimatedSection';
 import Image from 'next/image';
 
+// Available banner images for manufacturing (placed under public/images/banners/manufacturing)
+// Adjust this list as you add more files (e.g., "2.webp", "3.webp")
+const manufacturingImages = ["1.webp", "2.webp", "3.webp", "4.webp", "5.webp","6.webp"];
+
 const capabilities = [
   {
     title: "Precision Sheet Metal Fabrication",
@@ -41,7 +45,7 @@ export default function Manufacturing() {
     <div className="min-h-screen bg-white">
       {/* Hero Section */}
       <AnimatedSection animation="fadeInUp">
-        <section className="bg-gradient-to-br from-secondary/10 to-secondary/20 h-[100vh] pt-48 rounded-3xl my-2 mx-6">
+        <section className="bg-[#F7F2E6] h-[100vh] pt-48 rounded-3xl my-2 mx-6">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="text-center">
               <h1 className="text-4xl md:text-6xl font-semibold mb-6">
@@ -54,11 +58,11 @@ export default function Manufacturing() {
            
             </div>
              <Image
-              src="/images/about.webp"
-              alt="About GEE STAR"
+              src="/images/banners/manufacturing.webp"
+              alt="Manufacturing Banner"
               width={1200}
               height={100}
-              className="w-[50vw] h-full ml-[15vw]"
+              className="w-[35vw] h-full ml-[20vw]"
             />
           </div>
           
@@ -83,12 +87,9 @@ export default function Manufacturing() {
               <AnimatedSection key={index} animation="fadeInUp" delay={index * 0.1}>
                 <div className="bg-white rounded-xl shadow-lg hover:shadow-xl transition-all duration-300 p-8">
                   <div className="flex items-center flex-row  gap-20">
-                   <Image
-                    // src={`/images/${industry.title
-                    //   .toLowerCase()
-                    //   .replace(/\s+/g, "-")}.webp`}
-                    src={"/images/leadership.webp"}
-                    alt={""}
+                  <Image
+                    src={`/images/banners/manufacturing/${manufacturingImages[index % manufacturingImages.length]}`}
+                    alt={capability.title}
                     width={1200}
                     height={100}
                     className="lg:w-[40%] w-full rounded-3xl"

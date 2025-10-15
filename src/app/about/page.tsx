@@ -24,21 +24,16 @@ export default function About() {
       title: "MSME/Udyam Certified",
       description: "Strict internal QC & component testing protocols",
     },
-    {
-      icon: <Users className="w-8 h-8 text-primary" />,
-      title: "Leadership Excellence",
-      description:
-        "Engineering roots with international exposure and domain knowledge",
-    },
   ];
 
   return (
     <div className="min-h-screen">
       {/* Hero Section */}
-      <section className=" h-[100vh] pt-48 rounded-3xl my-2 mx-6">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <section className="bg-[#F3EBE0] pt-40 rounded-3xl my-2 mx-6">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col justify-center items-center">
+
           <AnimatedSection animation="fadeInUp">
-            <div className="text-center flex flex-col justify-center items-center">
+            <div className="text-center flex flex-col justify-center items-center l p-6">
               <h1 className="text-4xl md:text-6xl font-bold text-gray-900 mb-6">
                 About <span className="text-primary">GEE STAR</span>
               </h1>
@@ -48,11 +43,11 @@ export default function About() {
               </p>
             </div>
             <Image
-              src="/images/about.webp"
+              src="/images/banners/about.webp"
               alt="About GEE STAR"
               width={1200}
               height={100}
-              className="w-[50vw] h-full ml-[15vw]"
+              className="w-full h-full"
             />
           </AnimatedSection>
         </div>
@@ -69,8 +64,10 @@ export default function About() {
               <h2 className="text-3xl md:text-6xl font-semibold text-gray-900 mb-6">
                 Our Legacy & Vision
               </h2>
-
-              
+              <p className="text-lg text-gray-700 leading-relaxed">
+                GEE STAR began in 2000 under Late Shri Mohan Singh Ji (35+ years with Blue Star India & GECO, Dubai),
+                continuing a legacy of precision, quality & innovative air distribution solutions.
+              </p>
             </AnimatedSection>
 
             <AnimatedSection animation="fadeInRight" delay={0.2}>
@@ -78,8 +75,7 @@ export default function About() {
                 <div className="flex flex-col  lg:flex-row justify-between items-stretch gap-6">
                   {[
                     { label: "Established", value: "2000" },
-                    { label: "Product Range", value: "35+" },
-                    { label: "Projects Delivered", value: "500+" },
+                    { label: "Experience", value: "35+ Years" },
                     { label: "Make in India", value: "100%" },
                   ].map((item, i) => (
                     <div
@@ -89,7 +85,7 @@ export default function About() {
                       <div className="text-gray-900 text-lg font-semibold">
                         {item.label}
                       </div>
-                      <div className="text-6xl lg:text-7xl font-semibold text-red-600 mb-2">
+                      <div className="text-5xl font-semibold text-primary mb-2">
                         {item.value}
                       </div>
                     </div>
@@ -102,7 +98,7 @@ export default function About() {
       </section>
 
       {/* Our Differentiators */}
-      <section className="py-20 bg-secondary">
+      <section className="py-20 bg-background">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <AnimatedSection animation="fadeInUp">
             <div className="text-center mb-16">
@@ -114,7 +110,7 @@ export default function About() {
               </p>
             </div>
           </AnimatedSection>
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 ">
+          <div className="grid grid-cols-1 md:grid-cols-3  gap-8 ">
             {differentiators.map((item, index) => (
               <AnimatedSection
                 key={index}
@@ -143,8 +139,8 @@ export default function About() {
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
             <AnimatedSection animation="fadeInLeft">
               <div className=" rounded-2xl  text-white">
-                <Image 
-                  src="/images/leadership.webp"
+                <Image
+                  src="/images/banners/leader.webp"
                   alt="Leadership"
                   width={500}
                   height={300}
@@ -161,7 +157,7 @@ export default function About() {
                 leadership brings deep domain knowledge plus robust vendor
                 experience across public and private sectors.
               </p>
-              
+
             </AnimatedSection>
           </div>
         </div>

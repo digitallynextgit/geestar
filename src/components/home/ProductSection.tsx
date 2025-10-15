@@ -2,6 +2,7 @@
 
 import React, { useState } from "react";
 import Image from "next/image";
+import Link from "next/link";
 import { Fan, Wind, Target, Compass, Sparkles, LayoutPanelLeft, Gauge, Settings } from "lucide-react";
 import AnimatedSection from "@/components/AnimatedSection";
 
@@ -71,6 +72,18 @@ export default function ProductSection() {
     },
   ];
 
+  // Map homepage product types to dynamic product slugs
+  const slugByType: Record<string, string> = {
+    circular: "circular",
+    jet: "jet",
+    spot: "spot",
+    eyeball: "eyeball",
+    swirl: "pan",
+    perforated: "plate",
+    damper: "butterfly",
+    control: "damper",
+  };
+
   return (
     <section className="py-20 bg-transparent">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -92,11 +105,14 @@ export default function ProductSection() {
               animation="scaleIn"
               delay={index * 0.1}
             >
-              <div
-                className="bg-white rounded-xl shadow-lg p-6 hover:shadow-xl transition-all duration-500 ease-out border  h-full cursor-pointer transform hover:scale-105 relative overflow-hidden group"
-                onMouseEnter={() => setHoveredProduct(index)}
-                onMouseLeave={() => setHoveredProduct(null)}
+              <Link href={`/products/${slugByType[product.type] ?? product.type}`}
+                className="block h-full"
               >
+                <div
+                  className="app-card bg-white rounded-xl shadow-lg p-6 hover:shadow-xl transition-all duration-500 ease-out border h-full cursor-pointer transform hover:scale-105 relative overflow-hidden group"
+                  onMouseEnter={() => setHoveredProduct(index)}
+                  onMouseLeave={() => setHoveredProduct(null)}
+                >
                 {/* Background Moving Text */}
                 <div className="absolute inset-0 flex items-center pointer-events-none z-0 overflow-hidden">
                   <div className={`flex whitespace-nowrap transition-opacity duration-700 ease-in-out ${hoveredProduct === index ? 'animate-scroll opacity-100' : 'opacity-0'}`}>
@@ -130,10 +146,11 @@ export default function ProductSection() {
                 <h3 className="text-xl font-bold text-black mb-4 mr-8">
                   {product.title}
                 </h3>
-                <p className="text-gray-600 leading-relaxed text-sm transition-colors duration-300 ease-out group-hover:text-gray-800">
+                <p className="text-gray-600 leading-relaxed text-sm transition-colors duration-300 ease-out group-hover:text-gray-800 app-card-body">
                   {product.description}
                 </p>
-              </div>
+                </div>
+              </Link>
             </AnimatedSection>
           ))}
         </div>
