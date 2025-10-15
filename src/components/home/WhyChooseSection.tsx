@@ -5,6 +5,7 @@ import Image from "next/image";
 import { Clock, Shield, CheckCircle, Award, ArrowLeft, Home as HomeIcon, Menu } from "lucide-react";
 import AnimatedSection from "@/components/AnimatedSection";
 
+const WhyImages = ["1.webp", "2.webp", "3.webp", "4.webp", "5.webp"];
 export default function WhyChooseSection() {
   const whyChooseUs = [
     {
@@ -73,6 +74,13 @@ export default function WhyChooseSection() {
                       <p className="leading-relaxed text-sm text-right">
                         {feature.description}
                       </p>
+                     <Image
+                    src={`/images/home/${WhyImages[index % WhyImages.length]}`}
+                    alt={feature.title}
+                    width={1200}
+                    height={100}
+                    className="lg:w-[100%] object-cover rounded-2xl"
+                  />
                     </div>
                     <div className="flex justify-between space-x-4">
                       {/* Back Icon */}
