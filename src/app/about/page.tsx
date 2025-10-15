@@ -1,7 +1,7 @@
 "use client";
 
 import React from "react";
-import { Users, Award, Globe, Clock } from "lucide-react";
+import { Award, Globe, Clock } from "lucide-react";
 import AnimatedSection from "@/components/AnimatedSection";
 import Image from "next/image";
 

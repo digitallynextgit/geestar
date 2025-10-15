@@ -3,7 +3,7 @@
 import React from "react";
 import Image from "next/image";
 import { 
-  Fan, Wind, Target, Compass, Sparkles, LayoutPanelLeft, Gauge, Settings,
+  Fan, Wind, Target, Compass, LayoutPanelLeft, Gauge, Settings,
   CheckCircle, ArrowRight, Palette, Ruler, Building, Quote
 } from "lucide-react";
 import AnimatedSection from "@/components/AnimatedSection";

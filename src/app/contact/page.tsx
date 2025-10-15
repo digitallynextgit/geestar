@@ -58,7 +58,7 @@ export default function Contact() {
   return (
     <div className="min-h-screen">
       {/* Hero Section */}
-      <section className="bg-white h-[100vh] pt-48 rounded-3xl my-2 mx-6">
+      <section className="bg-white lg:h-[100vh] h-auto pt-28 md:pt-36 lg:pt-48 rounded-3xl my-2 mx-6">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <AnimatedSection animation="fadeInUp">
             <div className="text-center">
@@ -70,12 +70,12 @@ export default function Contact() {
                 technical support, and rapid quote requests.
               </p>
               <Image
-              src="/images/banners/contact.webp"
-              alt="Contact GEE STAR"
-              width={1200}
-              height={100}
-              className="w-[30vw] h-full ml-[22vw]"
-            />
+                src="/images/banners/contact.webp"
+                alt="Contact GEE STAR"
+                width={1200}
+                height={100}
+                className="w-full md:w-3/4 lg:w-[30vw] h-auto md:h-full mx-auto lg:ml-[22vw]"
+              />
             </div>
           </AnimatedSection>
         </div>
@@ -87,7 +87,7 @@ export default function Contact() {
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
             {contactInfo.map((info, index) => (
               <AnimatedSection key={index} animation="scaleIn" delay={index * 0.1}>
-                <div className="bg-white rounded-xl p-6 text-center hover:shadow-lg transition-shadow">
+                <div className="bg-white md:h-[35vh] h-auto rounded-xl p-6 text-center hover:shadow-lg transition-shadow">
                   <div className="w-16 h-16 bg-[#B38F6F]/20 rounded-full flex items-center justify-center mx-auto mb-4">
                     {info.icon}
                   </div>
@@ -105,19 +105,19 @@ export default function Contact() {
       </section>
 
       {/* Main Content - Form and Map */}
-      <section className="py-16 bg-[#F2F1ED]">
+      <section className="py-16 bg-[#F2F1ED] mt-0 lg:mt-[-5vw]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12">
             {/* Contact Form */}
             <AnimatedSection animation="fadeInUp">
-              <div className="bg-white rounded-2xl shadow-xl p-8">
+              <div className="bg-white rounded-2xl shadow-xl p-6 md:p-8 lg:h-[112vh] h-auto">
                 <h2 className="text-2xl font-bold text-[#161616] mb-6">Send us an Enquiry</h2>
                 <p className="text-[#161616]/80 mb-6">
                   Fill out the form below for project scope discussions and rapid quote requests.
                 </p>
                 
                 <form onSubmit={handleSubmit} className="space-y-6">
-                  <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+                  <div className="grid grid-cols-1 md:grid-cols-2 gap-4 md:gap-6">
                     <div>
                       <label className="block text-sm font-semibold text-[#161616] mb-2">
                         Full Name *
@@ -146,7 +146,7 @@ export default function Contact() {
                     </div>
                   </div>
 
-                  <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+                  <div className="grid grid-cols-1 md:grid-cols-2 gap-4 md:gap-6">
                     <div>
                       <label className="block text-sm font-semibold text-[#161616] mb-2">
                         Phone Number *
@@ -223,7 +223,7 @@ export default function Contact() {
                     <h3 className="text-xl font-semibold text-[#161616]">Our Location</h3>
                     <p className="text-[#161616]/70 mt-1">Visit our manufacturing facility in Noida</p>
                   </div>
-                  <div className="h-80">
+                  <div className="h-64 md:h-80">
                     <iframe
                       src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3502.0123456789!2d77.3123456!3d28.6123456!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjjCsDM2JzQ0LjQiTiA3N8KwMTgnNDQuNCJF!5e0!3m2!1sen!2sin!4v1234567890123"
                       width="100%"
@@ -283,30 +283,7 @@ export default function Contact() {
         </div>
       </section>
 
-      {/* Additional Information */}
-      <section className="py-16 bg-[#161616]">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <AnimatedSection animation="fadeInUp">
-            <div className="text-center text-[#F2F1ED]">
-              <h2 className="text-3xl font-bold mb-4">Why Choose GEE STAR?</h2>
-              <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mt-8">
-                <div>
-                  <h3 className="text-xl font-semibold mb-2">20+ Years Experience</h3>
-                  <p className="text-[#F2F1ED]/80">Trusted expertise in air distribution solutions</p>
-                </div>
-                <div>
-                  <h3 className="text-xl font-semibold mb-2">MSME Certified</h3>
-                  <p className="text-[#F2F1ED]/80">Government registered and quality assured</p>
-                </div>
-                <div>
-                  <h3 className="text-xl font-semibold mb-2">Custom Solutions</h3>
-                  <p className="text-[#F2F1ED]/80">Tailored products for your specific needs</p>
-                </div>
-              </div>
-            </div>
-          </AnimatedSection>
-        </div>
-      </section>
+
     </div>
   );
 }
