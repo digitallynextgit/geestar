@@ -3,7 +3,7 @@
 import React, { useState, useEffect } from 'react';
 import Link from 'next/link';
 import Image from 'next/image';
-import { Menu, X, ChevronDown } from 'lucide-react';
+import { Menu, X, ChevronDown, Mail, Phone } from 'lucide-react';
 import { productDetails } from '@/components/home/ProductDetailsSection';
 
 const Header = () => {
@@ -30,54 +30,76 @@ const Header = () => {
 
   return (
     <header
-      className={`sticky top-0 z-50 lg:mt-[-6vw] mt-0 transition-colors duration-300 ${
-        isScrolled ? 'bg-white shadow-md py-2' : 'bg-transparent lg:pt-10 pt-0 text-black'
-      }`}
+      className={`sticky top-0 z-50 lg:mt-[-8vw] mt-0 transition-colors duration-300 ${isScrolled ? 'bg-white shadow-md py-2' : 'bg-transparent lg:pt-10 pt-0 text-black'
+        }`}
     >
+        <div className=' px-10 py-1 flex justify-end gap-6 items-center bg-red-500 mb-4'>
+          <Link 
+            href="mailto:geestar2000@gmail.com"
+            className="flex items-center gap-2 text-sm text-white  transition-colors"
+            title="Email Geestar"
+            aria-label="Email Geestar"
+          >
+            <Mail className="w-4 h-4" />
+            geestar2000@gmail.com
+          </Link>
+          <Link
+            href="tel:+919818745945"
+            className="flex items-center gap-2 text-sm text-white  transition-colors"
+            title="Call +91 98187 45945"
+            aria-label="Call +91 98187 45945"
+          >
+            <Phone className="w-4 h-4" />
+            +91 98187 45945
+          </Link>
+        </div>
       <div className="max-w-7xl   mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="flex justify-between items-center h-16">
+
+
+
+
+        <div className="flex justify-between items-center h-10 pt-1">
+
           {/* Logo */}
           <Link href="/" className="flex items-center space-x-2">
             <Image
-              src="/images/logo-mark.svg"
+              src="/logo.webp"
               alt="Geestar Logo"
-              width={32}
-              height={32}
-              className="w-8 h-8 bg-primary rounded-full p-2"
+              width={200}
+              height={200}
+              className="l p-2"
             />
-            <span
+
+            {/* <span
               className={`text-2xl font-bold transition-colors ${
                 isScrolled ? 'text-gray-900' : 'text-gray-900'
               }`}
             >
               Geestar
-            </span>
+            </span> */}
           </Link>
 
           {/* Desktop Navigation */}
           <nav className="hidden md:flex items-center space-x-8">
             <Link
               href="/"
-              className={`font-medium transition-colors ${
-                isScrolled ? 'text-gray-700 hover:text-primary' : 'text-gray-900 hover:text-primary'
-              }`}
+              className={`font-medium transition-colors ${isScrolled ? 'text-gray-700 hover:text-primary' : 'text-gray-900 hover:text-primary'
+                }`}
             >
               Home
             </Link>
             <Link
               href="/about"
-              className={`font-medium transition-colors ${
-                isScrolled ? 'text-gray-700 hover:text-primary' : 'text-gray-900 hover:text-primary'
-              }`}
+              className={`font-medium transition-colors ${isScrolled ? 'text-gray-700 hover:text-primary' : 'text-gray-900 hover:text-primary'
+                }`}
             >
               About
             </Link>
             {/* Products Dropdown */}
             <div className="relative group">
               <button
-                className={`flex items-center font-medium transition-colors ${
-                  isScrolled ? 'text-gray-700 hover:text-primary' : 'text-gray-900 hover:text-primary'
-                }`}
+                className={`flex items-center font-medium transition-colors ${isScrolled ? 'text-gray-700 hover:text-primary' : 'text-gray-900 hover:text-primary'
+                  }`}
                 onClick={() => setIsProductsOpen((prev) => !prev)}
                 aria-haspopup="menu"
                 aria-expanded={isProductsOpen}
@@ -86,9 +108,8 @@ const Header = () => {
                 <ChevronDown className="w-4 h-4 ml-1" />
               </button>
               <div
-                className={`absolute left-0 -mt-1 w-[28rem] bg-white border border-gray-200 rounded-lg shadow-xl transition-all duration-200 ${
-                  isProductsOpen ? 'opacity-100 pointer-events-auto' : 'opacity-0 pointer-events-none'
-                } group-hover:opacity-100 group-hover:pointer-events-auto`}
+                className={`absolute left-0 -mt-1 w-[28rem] bg-white border border-gray-200 rounded-lg shadow-xl transition-all duration-200 ${isProductsOpen ? 'opacity-100 pointer-events-auto' : 'opacity-0 pointer-events-none'
+                  } group-hover:opacity-100 group-hover:pointer-events-auto`}
                 onMouseLeave={() => setIsProductsOpen(false)}
               >
                 <div className="grid grid-cols-2 gap-2 p-4 ">
@@ -118,25 +139,22 @@ const Header = () => {
             </div>
             <Link
               href="/industries"
-              className={`font-medium transition-colors ${
-                isScrolled ? 'text-gray-700 hover:text-primary' : 'text-gray-900 hover:text-primary'
-              }`}
+              className={`font-medium transition-colors ${isScrolled ? 'text-gray-700 hover:text-primary' : 'text-gray-900 hover:text-primary'
+                }`}
             >
               Industries
             </Link>
             <Link
               href="/manufacturing"
-              className={`font-medium transition-colors ${
-                isScrolled ? 'text-gray-700 hover:text-primary' : 'text-gray-900 hover:text-primary'
-              }`}
+              className={`font-medium transition-colors ${isScrolled ? 'text-gray-700 hover:text-primary' : 'text-gray-900 hover:text-primary'
+                }`}
             >
               Manufacturing
             </Link>
             <Link
               href="/contact"
-              className={`font-medium transition-colors ${
-                isScrolled ? 'text-gray-700 hover:text-primary' : 'text-gray-900 hover:text-primary'
-              }`}
+              className={`font-medium transition-colors ${isScrolled ? 'text-gray-700 hover:text-primary' : 'text-gray-900 hover:text-primary'
+                }`}
             >
               Contact
             </Link>
@@ -145,7 +163,7 @@ const Header = () => {
           {/* CTA Button */}
           <div className="hidden md:flex items-center space-x-4">
             <Link href="/quote">
-              <button className="bg-primary text-primary-foreground px-6 py-2 rounded-3xl font-medium hover:bg-primary/90 transition-colors">
+              <button className="bg-red-500 text-primary-foreground px-6 py-2 rounded-3xl font-medium hover:bg-primary/90 transition-colors">
                 Get Quote
               </button>
             </Link>
@@ -155,9 +173,8 @@ const Header = () => {
           <div className="md:hidden">
             <button
               onClick={toggleMenu}
-              className={`focus:outline-none ${
-                isScrolled ? 'text-gray-700 hover:text-primary' : 'text-white hover:text-primary/30'
-              }`}
+              className={`focus:outline-none ${isScrolled ? 'text-gray-700 hover:text-primary' : 'text-white hover:text-primary/30'
+                }`}
             >
               {isMenuOpen ? <X size={24} /> : <Menu size={24} />}
             </button>

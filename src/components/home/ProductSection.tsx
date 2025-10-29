@@ -85,14 +85,14 @@ export default function ProductSection() {
   };
 
   return (
-    <section className="py-20 bg-transparent">
+    <section className="py-20 bg-secondary">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <AnimatedSection animation="fadeInUp">
           <div className="text-center mb-16 flex lg:flex-row flex-col justify-between items-center">
             <h2 className="text-3xl md:text-4xl font-semibold text-gray-900 mb-4">
               Our Product Range
             </h2>
-            <p className="text-sm text-gray-800 max-w-sm text-end">
+            <p className="text-sm text-black font-semibold max-w-sm text-end">
               Comprehensive air distribution solutions crafted from high-grade
               aluminium and CRC sheets
             </p>

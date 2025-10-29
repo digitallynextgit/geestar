@@ -34,22 +34,22 @@ export default function Contact() {
 
   const contactInfo = [
     {
-      icon: <MapPin className="w-6 h-6 text-[#710014]" />,
+      icon: <MapPin className="w-6 h-6 text-primary" />,
       title: 'Address',
       details: ['B-121 & B-122, Sector 6', 'Noida – 201301', 'Uttar Pradesh, India']
     },
     {
-      icon: <Phone className="w-6 h-6 text-[#710014]" />,
+      icon: <Phone className="w-6 h-6 text-primary" />,
       title: 'Phone',
       details: ['+91 98187 45945', '+91 95827 52626']
     },
     {
-      icon: <Mail className="w-6 h-6 text-[#710014]" />,
+      icon: <Mail className="w-6 h-6 text-primary" />,
       title: 'Email',
       details: ['geestar2000@gmail.com']
     },
     {
-      icon: <Clock className="w-6 h-6 text-[#710014]" />,
+      icon: <Clock className="w-6 h-6 text-primary" />,
       title: 'Business Hours',
       details: ['Monday - Saturday: 9:00 AM - 6:00 PM', 'Sunday: Closed']
     }
@@ -63,7 +63,7 @@ export default function Contact() {
           <AnimatedSection animation="fadeInUp">
             <div className="text-center">
               <h1 className="text-4xl md:text-6xl font-bold text-[#161616] mb-6">
-            Contact <span className="text-[#710014]">Us</span>
+            Contact <span className="text-primary">Us</span>
           </h1>
               <p className="text-xl text-[#161616]/80 max-w-3xl mx-auto leading-relaxed">
                 Get in touch with our experts for custom air distribution solutions, 
@@ -128,7 +128,7 @@ export default function Contact() {
                         value={formData.name}
                         onChange={handleInputChange}
                         required
-                        className="w-full px-4 py-3 border border-[#B38F6F] rounded-lg focus:ring-2 focus:ring-[#710014] focus:border-transparent"
+                        className="w-full px-4 py-3 border border-[#B38F6F] rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent"
                       />
                     </div>
                     <div>
@@ -141,7 +141,7 @@ export default function Contact() {
                         value={formData.email}
                         onChange={handleInputChange}
                         required
-                        className="w-full px-4 py-3 border border-[#B38F6F] rounded-lg focus:ring-2 focus:ring-[#710014] focus:border-transparent"
+                        className="w-full px-4 py-3 border border-[#B38F6F] rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent"
                       />
                     </div>
                   </div>
@@ -157,7 +157,7 @@ export default function Contact() {
                         value={formData.phone}
                         onChange={handleInputChange}
                         required
-                        className="w-full px-4 py-3 border border-[#B38F6F] rounded-lg focus:ring-2 focus:ring-[#710014] focus:border-transparent"
+                        className="w-full px-4 py-3 border border-[#B38F6F] rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent"
                       />
                     </div>
                     <div>
@@ -169,7 +169,7 @@ export default function Contact() {
                         name="company"
                         value={formData.company}
                         onChange={handleInputChange}
-                        className="w-full px-4 py-3 border border-[#B38F6F] rounded-lg focus:ring-2 focus:ring-[#710014] focus:border-transparent"
+                        className="w-full px-4 py-3 border border-[#B38F6F] rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent"
                       />
                     </div>
                   </div>
@@ -184,7 +184,7 @@ export default function Contact() {
                       value={formData.projectScope}
                       onChange={handleInputChange}
                       placeholder="e.g., HVAC installation for 50-room hotel"
-                      className="w-full px-4 py-3 border border-[#B38F6F] rounded-lg focus:ring-2 focus:ring-[#710014] focus:border-transparent"
+                      className="w-full px-4 py-3 border border-[#B38F6F] rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent"
                     />
                   </div>
 
@@ -199,13 +199,13 @@ export default function Contact() {
                       rows={5}
                       required
                       placeholder="Describe your requirements, timeline, or any specific questions..."
-                      className="w-full px-4 py-3 border border-[#B38F6F] rounded-lg focus:ring-2 focus:ring-[#710014] focus:border-transparent"
+                      className="w-full px-4 py-3 border border-[#B38F6F] rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent"
                     />
                   </div>
 
                   <button
                     type="submit"
-                    className="w-full bg-[#710014] text-[#F2F1ED] py-4 px-6 rounded-lg font-semibold hover:bg-[#B38F6F] transition-colors flex items-center justify-center"
+                    className="w-full bg-primary text-[#F2F1ED] py-4 px-6 rounded-lg font-semibold hover:bg-[#B38F6F] transition-colors flex items-center justify-center"
                   >
                     <Send className="mr-2 w-5 h-5" />
                     Send Enquiry
@@ -245,10 +245,10 @@ export default function Contact() {
                       href="tel:+919818745945"
                       className="flex items-center p-4 bg-[#F2F1ED] rounded-lg hover:bg-[#B38F6F]/20 transition-colors"
                     >
-                      <Phone className="w-6 h-6 text-[#710014] mr-4" />
+                      <Phone className="w-6 h-6 text-primary mr-4" />
                       <div>
                         <p className="font-semibold text-[#161616]">Call Now</p>
-                        <p className="text-[#710014]">+91 98187 45945</p>
+                        <p className="text-primary">+91 98187 45945</p>
                       </div>
                     </a>
                     
@@ -256,10 +256,10 @@ export default function Contact() {
                       href="mailto:geestar2000@gmail.com"
                       className="flex items-center p-4 bg-[#F2F1ED] rounded-lg hover:bg-[#B38F6F]/20 transition-colors"
                     >
-                      <Mail className="w-6 h-6 text-[#710014] mr-4" />
+                      <Mail className="w-6 h-6 text-primary mr-4" />
                       <div>
                         <p className="font-semibold text-[#161616]">Email Us</p>
-                        <p className="text-[#710014]">geestar2000@gmail.com</p>
+                        <p className="text-primary">geestar2000@gmail.com</p>
                       </div>
                     </a>
                     
@@ -269,10 +269,10 @@ export default function Contact() {
                       rel="noopener noreferrer"
                       className="flex items-center p-4 bg-[#F2F1ED] rounded-lg hover:bg-[#B38F6F]/20 transition-colors"
                     >
-                      <MessageCircle className="w-6 h-6 text-[#710014] mr-4" />
+                      <MessageCircle className="w-6 h-6 text-primary mr-4" />
                       <div>
                         <p className="font-semibold text-[#161616]">WhatsApp</p>
-                        <p className="text-[#710014]">Instant Communication</p>
+                        <p className="text-primary">Instant Communication</p>
                       </div>
                     </a>
                   </div>

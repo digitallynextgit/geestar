@@ -61,7 +61,7 @@ export default function ProductPage() {
                   <h1 className="text-4xl md:text-5xl font-bold text-gray-900">{product.title}</h1>
                 </div>
                 {product.tagline && (
-                  <p className="text-base md:text-lg text-secondary font-medium mb-2">{product.tagline}</p>
+                  <p className="text-base md:text-lg text-red-500 font-medium mb-2">{product.tagline}</p>
                 )}
                 <p className="text-lg text-gray-600 mb-6">{product.description}</p>
                 <div className="flex flex-wrap gap-3">
@@ -174,7 +174,7 @@ export default function ProductPage() {
                     <h4 className="font-semibold text-gray-900 mb-4">Standard Sizes</h4>
                     <div className="flex flex-wrap gap-3">
                       {sizeRanges.standard.map((size, index) => (
-                        <span key={index} className="bg-secondary/20 text-secondary px-4 py-2 rounded-full font-medium">
+                        <span key={index} className="bg-secondary/20 text-black px-4 py-2 rounded-full font-medium">
                           {size}
                         </span>
                       ))}
@@ -183,8 +183,8 @@ export default function ProductPage() {
                 )}
                 {sizeRanges.custom && (
                   <div className="bg-secondary/10 border border-secondary/30 rounded-lg p-6">
-                    <h4 className="font-semibold text-secondary mb-2">Custom Sizes Available</h4>
-                    <p className="text-secondary">{sizeRanges.custom}</p>
+                    <h4 className="font-semibold text-red-500 mb-2">Custom Sizes Available</h4>
+                    <p className="text-black">{sizeRanges.custom}</p>
                   </div>
                 )}
               </div>

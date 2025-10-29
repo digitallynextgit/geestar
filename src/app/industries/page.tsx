@@ -122,14 +122,14 @@ export default function Industries() {
       </AnimatedSection>
 
       {/* Industries Grid */}
-      <section className="py-20 bg-gray-50">
+      <section className="py-20 bg-secondary">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <AnimatedSection animation="fadeInUp">
             <div className="text-center mb-16">
               <h2 className="text-3xl md:text-6xl font-semibold text-gray-900 mb-4">
                 Specialized Solutions for Every Sector
               </h2>
-              <p className="text-xl text-gray-600 max-w-3xl mx-auto">
+              <p className="text-xl text-black max-w-3xl mx-auto">
                 Our expertise spans across diverse industries, each with unique
                 air distribution requirements and regulatory standards
               </p>

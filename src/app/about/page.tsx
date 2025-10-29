@@ -80,12 +80,12 @@ export default function About() {
                   ].map((item, i) => (
                     <div
                       key={i}
-                      className="flex-1 flex flex-col bg-background justify-between text-left bg-soft rounded-2xl p-8 min-h-[300px] min-w-[250px]"
+                      className="flex-1 flex flex-col bg-secondary justify-between text-left bg-soft rounded-2xl p-8 min-h-[300px] min-w-[250px]"
                     >
                       <div className="text-gray-900 text-lg font-semibold">
                         {item.label}
                       </div>
-                      <div className="text-5xl font-semibold text-primary mb-2">
+                      <div className="text-5xl font-semibold text-white mb-2">
                         {item.value}
                       </div>
                     </div>
@@ -98,14 +98,14 @@ export default function About() {
       </section>
 
       {/* Our Differentiators */}
-      <section className="py-20 bg-background">
+      <section className="py-20 bg-secondary">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <AnimatedSection animation="fadeInUp">
             <div className="text-center mb-16">
               <h2 className="text-3xl md:text-6xl font-semibold text-gray-900 mb-4">
                 Our Differentiators
               </h2>
-              <p className="text-xl text-gray-600 max-w-3xl mx-auto">
+              <p className="text-xl text-gray max-w-3xl mx-auto">
                 What sets GEE STAR apart in the air distribution industry
               </p>
             </div>
@@ -122,8 +122,8 @@ export default function About() {
                   <h3 className="text-2xl font-semibold text-gray-900 mb-3">
                     {item.title}
                   </h3>
-                  <div className="border-3 border-gray-400 rounded-3xl w-[30%]" />
-                  <p className="text-gray-600 leading-relaxed">
+                  <div className="border-3 border-white rounded-3xl w-[30%]" />
+                  <p className="text-black leading-relaxed">
                     {item.description}
                   </p>
                 </div>

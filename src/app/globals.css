@@ -51,13 +51,13 @@
   --card-foreground: #161616;
   --popover: #FFFFFF;
   --popover-foreground: #161616;
-  --primary: #710014; /* Crimson Depth */
+  --primary: #FF0000; /* Crimson Depth */
   --primary-foreground: #F2F1ED; /* Soft Pearl on primary */
-  --secondary: #B38F6F; /* Warm Sand */
+  --secondary: #fbbea8; /* Warm Sand */
   --secondary-foreground: #161616;
   --muted: oklch(0.97 0 0);
   --muted-foreground: oklch(0.556 0 0);
-  --accent: #B38F6F; /* Warm Sand */
+  --accent: #fbbea8; /* Warm Sand */
   --accent-foreground: #161616;
   --destructive: oklch(0.577 0.245 27.325);
   --border: #E2E2E2;

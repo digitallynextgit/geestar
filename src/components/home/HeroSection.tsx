@@ -6,8 +6,8 @@ import AnimatedSection from "@/components/AnimatedSection";
 
 export default function HeroSection() {
   return (
-    <section className="max-w-[95vw] mx-auto">
-      <div className="px-4 sm:px-6 lg:px-8 bg-secondary/20 h-[90vh] pt-32 rounded-3xl">
+    <section className="max-w-[95vw] mx-auto ">
+      <div className="px-4 sm:px-6 lg:px-8 bg-secondary/20 h-[90vh] pt-36 rounded-3xl">
         <div className="grid grid-cols-1 gap-12 items-center max-w-7xl mx-auto">
           <AnimatedSection animation="fadeInLeft">
             <h1 className="text-4xl md:text-5xl font-bold leading-14 text-center text-gray-900 mb-6">
