@@ -11,14 +11,14 @@ import Link from "next/link";
 
 // Product image mapping
 export const productImages: Record<string, string> = {
-  circular: "/images/products/cir.jpg",
-  spot: "/images/products/spotdiff.jpg",
-  airshower: "/images/products/airshower.jpg",
-  jet: "/images/products/jetdiff.jpg",
-  eyeball: "/images/products/eyeballdiff.jpg",
-  pan: "/images/products/pandiff.jpg",
-  plate: "/images/products/platediff.jpg",
-  exhaust: "/images/products/exhaustvaluse.jpg",
+  circular: "/images/products/2.webp",
+  spot: "/images/products/5.webp",
+  airshower: "/images/products/6.webp",
+  jet: "/images/products/8.webp",
+  eyeball: "/images/products/9.webp",
+  pan: "/images/products/4.webp",
+  plate: "/images/products/3.webp",
+  exhaust: "/images/products/7.webp",
   damper: "/images/products/damper.jpg",
   butterfly: "/images/products/butterflydamper.jpg",
   spigot: "/images/products/ductadaptor.jpg",

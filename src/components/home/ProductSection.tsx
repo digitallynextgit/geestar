@@ -8,11 +8,11 @@ import AnimatedSection from "@/components/AnimatedSection";
 
 // Map product types to actual image filenames in public/images/products
 const imageByType: Record<string, string> = {
-  circular: "cir.jpg",
-  jet: "jetdiff.jpg",
-  spot: "spotdiff.jpg",
-  eyeball: "eyeballdiff.jpg",
-  swirl: "pandiff.jpg",
+  circular: "2.webp",
+  jet: "8.webp",
+  spot: "5.webp",
+  eyeball: "9.webp",
+  swirl: "4.webp",
   perforated: "platediff.jpg",
   damper: "butterflydamper.jpg",
   control: "damper.jpg",
