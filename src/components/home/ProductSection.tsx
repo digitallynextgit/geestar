@@ -12,9 +12,10 @@ const imageByType: Record<string, string> = {
   jet: "8.webp",
   spot: "5.webp",
   eyeball: "9.webp",
-  swirl: "4.webp",
+  pan: "4.webp",
   perforated: "platediff.jpg",
-  damper: "butterflydamper.jpg",
+  plate: "3.webp",
+  exhaust: "7.webp",
   control: "damper.jpg",
 };
 
@@ -47,29 +48,37 @@ export default function ProductSection() {
       type: "eyeball"
     },
     {
-      title: "Swirl Diffusers",
-      description: "Swirl pattern air distribution with aesthetic appeal.",
+      title: "Pan Diffusers",
+      description: "Pan pattern air distribution with aesthetic appeal.",
       icon: <Sparkles className="w-6 h-6 text-primary" />,
-      type: "swirl"
+      type: "pan"
     },
     {
-      title: "Perforated Diffusers",
+      title: "Round Plaque Diffuser",
       description: "Multi-directional airflow through precision perforations.",
       icon: <LayoutPanelLeft className="w-6 h-6 text-primary" />,
-      type: "perforated"
+      type: "plate"
     },
+    {
+      title: "Exhaust Diffusers",
+      description: "Ideal for exhaust systems, providing uniform airflow.",
+      icon: <Gauge className="w-6 h-6 text-primary" />,
+      type: "exhaust"
+    },
+        {
+      title: "Volume Control Dampers",
+      description: "Precise airflow control with manual or motorized operation.",
+      icon: <Settings className="w-6 h-6 text-primary" />,
+      type: "control"
+    },
+
     {
       title: "Pressure Relief Dampers",
       description: "Automatic pressure regulation for system protection.",
       icon: <Gauge className="w-6 h-6 text-primary" />,
       type: "damper"
     },
-    {
-      title: "Volume Control Dampers",
-      description: "Precise airflow control with manual or motorized operation.",
-      icon: <Settings className="w-6 h-6 text-primary" />,
-      type: "control"
-    },
+
   ];
 
   // Map homepage product types to dynamic product slugs

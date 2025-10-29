@@ -12,10 +12,10 @@ import Link from "next/link";
 // Product image mapping
 export const productImages: Record<string, string> = {
   circular: "/images/products/2.webp",
-  spot: "/images/products/5.webp",
-  airshower: "/images/products/6.webp",
   jet: "/images/products/8.webp",
+  spot: "/images/products/5.webp",
   eyeball: "/images/products/9.webp",
+  airshower: "/images/products/6.webp",
   pan: "/images/products/4.webp",
   plate: "/images/products/3.webp",
   exhaust: "/images/products/7.webp",
