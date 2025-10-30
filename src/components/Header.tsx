@@ -30,35 +30,36 @@ const Header = () => {
 
   return (
     <header
-      className={`sticky top-0 z-50 lg:mt-[-8vw] mt-0 transition-colors duration-300 ${isScrolled ? 'bg-white shadow-md py-2' : 'bg-transparent lg:pt-10 pt-0 text-black'
+      className={`sticky top-0 z-50 pb-4 mt-0 bg-white transition-colors duration-300 ${isScrolled ? 'bg-white shadow-md ' : 'bg-transparent  text-black'
         }`}
     >
-        <div className=' px-10 py-1 flex justify-end gap-6 items-center bg-red-500 mb-4'>
-          <Link 
-            href="mailto:geestar2000@gmail.com"
-            className="flex items-center gap-2 text-sm text-white  transition-colors"
-            title="Email Geestar"
-            aria-label="Email Geestar"
-          >
-            <Mail className="w-4 h-4" />
-            geestar2000@gmail.com
-          </Link>
-          <Link
-            href="tel:+919818745945"
-            className="flex items-center gap-2 text-sm text-white  transition-colors"
-            title="Call +91 98187 45945"
-            aria-label="Call +91 98187 45945"
-          >
-            <Phone className="w-4 h-4" />
-            +91 98187 45945
-          </Link>
-        </div>
+
+      <div className=' px-10 py-1 flex justify-end gap-6 items-center bg-red-500 mb-4'>
+        <Link
+          href="mailto:geestar2000@gmail.com"
+          className="flex items-center gap-2 text-sm text-white  transition-colors"
+          title="Email Geestar"
+          aria-label="Email Geestar"
+        >
+          <Mail className="w-4 h-4" />
+          geestar2000@gmail.com
+        </Link>
+        <Link
+          href="tel:+919818745945"
+          className="flex items-center gap-2 text-sm text-white  transition-colors"
+          title="Call +91 98187 45945"
+          aria-label="Call +91 98187 45945"
+        >
+          <Phone className="w-4 h-4" />
+          +91 98187 45945
+        </Link>
+      </div>
       <div className="max-w-7xl   mx-auto px-4 sm:px-6 lg:px-8">
 
 
 
 
-        <div className="flex justify-between items-center h-10 pt-1">
+        <div className="flex justify-between items-center h-8 pt-1">
 
           {/* Logo */}
           <Link href="/" className="flex items-center space-x-2">

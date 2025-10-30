@@ -6,42 +6,47 @@ import AnimatedSection from "@/components/AnimatedSection";
 
 export default function HeroSection() {
   return (
-    <section className="max-w-[95vw] mx-auto ">
-      <div className="px-4 sm:px-6 lg:px-8 bg-secondary/20 h-[90vh] pt-36 rounded-3xl">
-        <div className="grid grid-cols-1 gap-12 items-center max-w-7xl mx-auto">
+    <section className="max-w-[95vw] mx-auto">
+      <div className="px-4 sm:px-6 lg:px-8 lg:h-[90vh] h-[100vh] lg:pt-36 pt-10 rounded-3xl bg-cover bg-center bg-no-repeat relative bg-[url('/images/banner-mobile.webp')] md:bg-[url('/images/banner.webp')] ">
+        {/* Overlay for better text readability */}
+        <div className="absolute inset-0 "></div>
+
+        {/* Content */}
+        <div className="relative z-10 grid grid-cols-1 gap-12 items-start md:items-center max-w-7xl mx-auto">
           <AnimatedSection animation="fadeInLeft">
-            <h1 className="text-4xl md:text-5xl font-bold leading-14 text-center text-gray-900 mb-6">
+            <h1 className="text-3xl md:text-5xl font-bold lg:leading-14 leading-10 text-center md:text-left text-white lg:mb-6 drop-shadow-lg">
               Delivering Precision in
-              <span className="text-primary">
+              <span className="text-red-500 text-3xl md:text-6xl drop-shadow-md text-white-border">
                 <br /> Air Distribution
               </span>
+
+
               <br />
               Products Since 2000
             </h1>
-            <p className="text-md text-gray-800 mb-8 leading-relaxed text-center max-w-3xl mx-auto">
+            <p className="lg:text-md text-sm text-white/90 lg:mb-8 mb-3 leading-relaxed lg:text-left text-center md:text-left max-w-3xl drop-shadow-md">
               Trusted by HVAC contractors, clean-room integrators &
               infrastructure developers for premium air distribution solutions
               across India.
             </p>
-            <div className="flex flex-col sm:flex-row justify-center items-center gap-4 text-sm">
-              <button className="bg-primary text-primary-foreground px-4 py-3 rounded-3xl font-semibold hover:bg-primary/90 transition-colors flex items-center justify-center">
+            <div className="flex flex-row  justify-center md:justify-start items-start md:items-center gap-4 text-sm">
+              <button className="bg-red-600 text-white px-4 py-3 rounded-3xl font-semibold hover:bg-red-700 transition-colors flex items-center justify-center shadow-lg">
                 Get a Quote
                 <ArrowRight className="ml-2 w-5 h-5" />
               </button>
-              <button className="border-2 border-primary text-primary px-4 py-3 rounded-3xl font-semibold hover:bg-secondary/20 transition-colors">
+              <button className="border-2 border-white text-white px-4 py-3 rounded-3xl font-semibold hover:bg-white/10 transition-colors backdrop-blur-sm">
                 View Products
               </button>
             </div>
           </AnimatedSection>
-          <AnimatedSection
-            animation="fadeInRight"
-            delay={0.2}
-            className="max-w-4xl mx-auto"
+          <div
+
+            className="max-w-4xl mx-auto hidden lg:block"
           >
-            <div className="bg-white rounded-3xl shadow-2xl py-4 px-6">
+            <div className="bg-white/95 backdrop-blur-sm rounded-3xl shadow-2xl py-4 px-6">
               <div className="flex items-center justify-center gap-6">
                 <div className="text-center">
-                  <div className="text-xl font-bold text-primary mb-2">
+                  <div className="text-xl font-bold text-red-600 mb-2">
                     20+
                   </div>
                   <div className="text-gray-600 text-base">
@@ -49,28 +54,28 @@ export default function HeroSection() {
                   </div>
                 </div>
                 <div className="text-center">
-                  <div className="text-xl font-bold text-primary mb-2">
+                  <div className="text-xl font-bold text-red-600 mb-2">
                     High‑Grade
                   </div>
                   <div className="text-gray-600 text-base">
-                     Aluminium & CRC
+                    Aluminium & CRC
                   </div>
                 </div>
                 <div className="text-center">
-                  <div className="text-xl font-bold text-primary mb-2">
+                  <div className="text-xl font-bold text-red-600 mb-2">
                     MSME
                   </div>
                   <div className="text-gray-600 text-base">Certified</div>
                 </div>
                 <div className="text-center">
-                  <div className="text-xl font-bold text-primary mb-2">
+                  <div className="text-xl font-bold text-red-600 mb-2">
                     100%
                   </div>
                   <div className="text-gray-600 text-base">Make in India</div>
                 </div>
               </div>
             </div>
-          </AnimatedSection>
+          </div>
         </div>
       </div>
     </section>

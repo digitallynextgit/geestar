@@ -162,3 +162,8 @@
 .app-card-body {
   flex: 1 1 auto;
 }
+
+.text-white-border {
+  -webkit-text-stroke: 2px white;
+}
+
