@@ -24,7 +24,7 @@ export default function HeroSection() {
               <br />
               Products Since 2000
             </h1>
-            <p className="lg:text-md text-sm text-white/90 lg:mb-8 mb-3 leading-relaxed lg:text-left text-center md:text-left max-w-3xl drop-shadow-md">
+            <p className="lg:text-xl text-sm text-white/90 lg:mb-8 mb-3 leading-relaxed lg:text-left text-center md:text-left max-w-3xl drop-shadow-md">
               Trusted by HVAC contractors, clean-room integrators &
               infrastructure developers for premium air distribution solutions
               across India.

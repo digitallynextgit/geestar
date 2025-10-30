@@ -72,12 +72,12 @@ export default function ProductSection() {
       type: "control"
     },
 
-    {
-      title: "Pressure Relief Dampers",
-      description: "Automatic pressure regulation for system protection.",
-      icon: <Gauge className="w-6 h-6 text-primary" />,
-      type: "damper"
-    },
+    // {
+    //   title: "Pressure Relief Dampers",
+    //   description: "Automatic pressure regulation for system protection.",
+    //   icon: <Gauge className="w-6 h-6 text-primary" />,
+    //   type: "damper"
+    // },
 
   ];
 
